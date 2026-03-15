@@ -1,0 +1,8 @@
+[
+  {
+    "provider_id": "greentic.events.sms.twilio",
+    "domain": "events",
+    "pack_path": "demo-bundle/providers/events/events-sms-twilio.gtpack",
+    "id_source": "manifest"
+  }
+]

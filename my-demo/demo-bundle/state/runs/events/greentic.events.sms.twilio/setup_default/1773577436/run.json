@@ -1,0 +1,51 @@
+{
+  "session_id": "a5cda02b-54a6-4d51-b6a9-567f71c065ed",
+  "pack_id": "greentic.events.sms.twilio",
+  "pack_version": "0.1.0",
+  "flow_id": "setup_default",
+  "started_at_utc": "2026-03-15T12:23:56.664994098Z",
+  "finished_at_utc": "2026-03-15T12:23:56.667082365Z",
+  "status": "Failure",
+  "error": "missing operation for node `configure` (component `templating.handlebars`); expected node.component.operation to be set",
+  "node_summaries": [
+    {
+      "node_id": "configure",
+      "component": "templating.handlebars",
+      "status": "Error",
+      "duration_ms": 0
+    }
+  ],
+  "failures": {
+    "_runtime": {
+      "code": "runtime-error",
+      "message": "missing operation for node `configure` (component `templating.handlebars`); expected node.component.operation to be set",
+      "details": {
+        "stage": "execute"
+      },
+      "transcript_offsets": [
+        0,
+        0
+      ],
+      "log_paths": []
+    },
+    "configure": {
+      "code": "component-failed",
+      "message": "missing operation for node `configure` (component `templating.handlebars`); expected node.component.operation to be set",
+      "details": {
+        "code": "component-failed",
+        "details": {
+          "node": "configure"
+        },
+        "message": "missing operation for node `configure` (component `templating.handlebars`); expected node.component.operation to be set"
+      },
+      "transcript_offsets": [
+        0,
+        1120
+      ],
+      "log_paths": [
+        "demo-bundle/state/runs/events/greentic.events.sms.twilio/setup_default/1773577436/logs/configure.stderr.log"
+      ]
+    }
+  },
+  "artifacts_dir": "demo-bundle/state/runs/events/greentic.events.sms.twilio/setup_default/1773577436"
+}

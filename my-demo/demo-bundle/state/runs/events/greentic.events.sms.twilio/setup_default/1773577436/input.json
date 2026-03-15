@@ -1,0 +1,34 @@
+{
+  "answers_json": "{}",
+  "config": {
+    "id": "greentic.events.sms.twilio"
+  },
+  "id": "greentic.events.sms.twilio",
+  "msg": {
+    "channel": "setup",
+    "id": "greentic.events.sms.twilio.setup",
+    "message": {
+      "id": "greentic.events.sms.twilio.setup_default__collect",
+      "text": "Collect inputs for setup_default."
+    },
+    "metadata": {},
+    "reply_scope": "",
+    "session_id": "setup",
+    "tenant": {
+      "env": "dev",
+      "team": "default",
+      "team_id": "default",
+      "tenant": "default",
+      "tenant_id": "default"
+    },
+    "text": "Collect inputs for setup_default.",
+    "user_id": "operator"
+  },
+  "payload": {
+    "id": "greentic.events.sms.twilio-setup_default",
+    "spec_ref": "assets/setup.yaml"
+  },
+  "setup_answers": {},
+  "team": "default",
+  "tenant": "default"
+}

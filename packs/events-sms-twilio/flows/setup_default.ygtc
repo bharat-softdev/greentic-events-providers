@@ -1,4 +1,4 @@
-id: setup-default
+id: setup_default
 title: Setup Default
 description: Default setup lifecycle flow.
 type: messaging

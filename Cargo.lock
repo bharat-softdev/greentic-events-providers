@@ -1798,7 +1798,6 @@ version = "0.4.91"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "f3414d617684f13dd90409d7b05434b3bb36c93e336df9296c8f652f0f984138"
 dependencies = [
- "greentic-interfaces",
  "greentic-types",
  "wit-bindgen 0.52.0",
  "wit-bindgen-core 0.52.0",

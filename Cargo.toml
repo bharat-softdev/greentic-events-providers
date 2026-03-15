@@ -28,7 +28,7 @@ base64 = "0.22.1"
 blake3 = "1"
 ciborium = { version = "0.2", default-features = false }
 chrono = { version = "0.4", default-features = false, features = ["clock"] }
-greentic-interfaces-guest = "0.4"
+greentic-interfaces-guest = { version = "0.4", default-features = false }
 greentic-oauth-sdk = { version = "0.4" }
 greentic-secrets = { version = "0.4" }
 greentic-types = "0.4"

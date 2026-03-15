@@ -1,0 +1,4 @@
+status: Failure
+pack_id: greentic.events.sms.twilio
+flow_id: setup_default
+error: missing operation for node `configure` (component `templating.handlebars`); expected node.component.operation to be set

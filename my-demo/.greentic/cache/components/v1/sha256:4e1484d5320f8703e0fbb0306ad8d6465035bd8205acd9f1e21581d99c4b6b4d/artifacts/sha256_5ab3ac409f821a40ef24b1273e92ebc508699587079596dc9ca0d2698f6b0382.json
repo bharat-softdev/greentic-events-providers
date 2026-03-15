@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "engine_profile_id": "sha256:4e1484d5320f8703e0fbb0306ad8d6465035bd8205acd9f1e21581d99c4b6b4d",
+  "wasmtime_version": "42.0.1",
+  "target_triple": "x86_64-linux",
+  "cpu_policy": "native",
+  "config_fingerprint": "default",
+  "wasm_digest": "sha256:5ab3ac409f821a40ef24b1273e92ebc508699587079596dc9ca0d2698f6b0382",
+  "artifact_bytes": 1192432,
+  "created_at": "2026-03-15T12:23:56.311608398+00:00",
+  "last_access_at": "2026-03-15T12:23:56.311608398+00:00",
+  "hit_count": 0
+}

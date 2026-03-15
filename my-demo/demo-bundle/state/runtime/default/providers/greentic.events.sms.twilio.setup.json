@@ -1,0 +1,60 @@
+{
+  "provider": "greentic.events.sms.twilio",
+  "flow": "setup_default",
+  "status": "Failure",
+  "success": false,
+  "stdout": "",
+  "stderr": "missing operation for node `configure` (component `templating.handlebars`); expected node.component.operation to be set",
+  "parsed": {
+    "artifacts_dir": "demo-bundle/state/runs/events/greentic.events.sms.twilio/setup_default/1773577436",
+    "error": "missing operation for node `configure` (component `templating.handlebars`); expected node.component.operation to be set",
+    "failures": {
+      "_runtime": {
+        "code": "runtime-error",
+        "details": {
+          "stage": "execute"
+        },
+        "log_paths": [],
+        "message": "missing operation for node `configure` (component `templating.handlebars`); expected node.component.operation to be set",
+        "transcript_offsets": [
+          0,
+          0
+        ]
+      },
+      "configure": {
+        "code": "component-failed",
+        "details": {
+          "code": "component-failed",
+          "details": {
+            "node": "configure"
+          },
+          "message": "missing operation for node `configure` (component `templating.handlebars`); expected node.component.operation to be set"
+        },
+        "log_paths": [
+          "demo-bundle/state/runs/events/greentic.events.sms.twilio/setup_default/1773577436/logs/configure.stderr.log"
+        ],
+        "message": "missing operation for node `configure` (component `templating.handlebars`); expected node.component.operation to be set",
+        "transcript_offsets": [
+          0,
+          1120
+        ]
+      }
+    },
+    "finished_at_utc": "2026-03-15T12:23:56.667082365Z",
+    "flow_id": "setup_default",
+    "node_summaries": [
+      {
+        "component": "templating.handlebars",
+        "duration_ms": 0,
+        "node_id": "configure",
+        "status": "Error"
+      }
+    ],
+    "pack_id": "greentic.events.sms.twilio",
+    "pack_version": "0.1.0",
+    "session_id": "a5cda02b-54a6-4d51-b6a9-567f71c065ed",
+    "started_at_utc": "2026-03-15T12:23:56.664994098Z",
+    "status": "Failure"
+  },
+  "timestamp": "2026-03-15T12:23:56.671700671Z"
+}
